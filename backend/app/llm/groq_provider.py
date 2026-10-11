@@ -1,4 +1,4 @@
-"""GroqProvider — the real LLM: Llama 3.3 70B via Groq's OpenAI-compatible API.
+"""GroqProvider — the real LLM: gpt-oss-120b via Groq's OpenAI-compatible API.
 """
 import json
 from typing import Any

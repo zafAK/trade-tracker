@@ -82,7 +82,7 @@ cp .env.example .env
 | `TRADESOURCE` | `fixture` | `fixture` (bundled sample data) or `stock_watcher` (live feed) |
 | `LLM_PROVIDER` | `mock` | `mock` (no key needed) or `groq` |
 | `GROQ_API_KEY` | _unset_ | Required only when `LLM_PROVIDER=groq`. Free key at [console.groq.com](https://console.groq.com) |
-| `GROQ_MODEL` | `llama-3.3-70b-versatile` | |
+| `GROQ_MODEL` | `openai/gpt-oss-120b` | |
 
 `.env` is gitignored — keep real keys out of version control.
 
